@@ -14,8 +14,12 @@ dependencies {
     implementation("org.mongodb:mongodb-driver-sync:5.5.1")
     // https://mvnrepository.com/artifact/redis.clients/jedis
     implementation("redis.clients:jedis:7.0.0")
-    // https://mvnrepository.com/artifact/org.elasticsearch.client/elasticsearch-rest-high-level-client
-    implementation("org.elasticsearch.client:elasticsearch-rest-high-level-client:7.17.28")
+// https://mvnrepository.com/artifact/co.elastic.clients/elasticsearch-java
+    implementation("co.elastic.clients:elasticsearch-java:8.17.2")
+    // https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind
+    // https://mvnrepository.com/artifact/tools.jackson.core/jackson-databind
+    implementation("tools.jackson.core:jackson-databind:3.0.3")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.20.1")
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
 }
